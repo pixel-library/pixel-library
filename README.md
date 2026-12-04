@@ -1,3 +1,4 @@
+
 <!-- ==================== LANDSCAPE HEADER ==================== -->
 
 <p align="center">
@@ -8,7 +9,7 @@
   />
 </p>
 
-#  Namaste
+# Namaste
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=Rudra%20Sharma&fontSize=55&fontColor=ffffff&color=0:0f2027,50:203a43,100:2c5364&stroke=ffffff&strokeWidth=1&desc=Frontend%20Developer%20%7C%20Full-Stack%20Explorer%20%7C%20AIML%20Student&descSize=16&descAlignY=72&animation=fadeIn" width="100%" alt="Rudra Sharma developer banner"/>
@@ -47,7 +48,7 @@ I'm a developer from India who enjoys turning ideas into clean, functional, and 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,tailwind,mongodb,mysql,postgres,git,github,vscode,vite,fastapi&perline=9" alt="Languages and developer tools"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,tailwind,mongodb,mysql,postgres,git,github,vscode,vite,fastapi,figma&perline=9" alt="Languages and developer tools"/>
 </p>
 
 ## 💻 Tech Stack
@@ -61,6 +62,7 @@ I'm a developer from India who enjoys turning ideas into clean, functional, and 
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -78,7 +80,6 @@ I'm a developer from India who enjoys turning ideas into clean, functional, and 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pixel-library&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
 </p>
-
 
 <!-- ==================== LANDSCAPE FOOTER ==================== -->
 
