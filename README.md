@@ -47,7 +47,7 @@ I'm a developer from India who enjoys turning ideas into clean, functional, and 
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,postgres,git,github,vscode,vite,fastapi&perline=9" alt="Languages and developer tools"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,tailwind,mongodb,mysql,postgres,git,github,vscode,vite,fastapi&perline=9" alt="Languages and developer tools"/>
 </p>
 
 ## 💻 Tech Stack
