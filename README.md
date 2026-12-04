@@ -13,15 +13,7 @@
 
 ## 👋 About Me
 
-<img align="right" alt="Developer coding illustration" width="230" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif"/>
-
-I'm a developer from India who enjoys turning ideas into clean, functional, and modern digital experiences.
-
-- 💻 Focused on frontend and full-stack development.
-- ⚛️ Building projects with React and modern web technologies.
-- ⚙️ Exploring backend development, REST APIs, and databases.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🌱 Constantly learning, building, and improving my skills.
+I'm Rudra, a developer who loves coding, designing, and learning new technologies. Always exploring, creating, and building new things.
 
 🌐 Reach Me On
 
