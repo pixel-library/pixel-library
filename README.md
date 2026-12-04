@@ -1,15 +1,4 @@
-
-<!-- ==================== LANDSCAPE HEADER ==================== -->
-
-<p align="center">
-  <img
-    src="./assets/header-landscape.png"
-    width="100%"
-    alt="Scenic landscape header"
-  />
-</p>
-
-# Namaste
+# Hi !
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=Rudra%20Sharma&fontSize=55&fontColor=ffffff&color=0:0f2027,50:203a43,100:2c5364&stroke=ffffff&strokeWidth=1&desc=Frontend%20Developer%20%7C%20Full-Stack%20Explorer%20%7C%20AIML%20Student&descSize=16&descAlignY=72&animation=fadeIn" width="100%" alt="Rudra Sharma developer banner"/>
@@ -70,23 +59,4 @@ I'm a developer from India who enjoys turning ideas into clean, functional, and 
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 </p>
 
-## 📊 GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pixel-library&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pixel-library&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pixel-library&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-</p>
-
-<!-- ==================== LANDSCAPE FOOTER ==================== -->
-
-<p align="center">
-  <img
-    src="./assets/footer-landscape.png"
-    width="100%"
-    alt="Scenic landscape footer"
-  />
-</p>
